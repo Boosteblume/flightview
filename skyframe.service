@@ -1,0 +1,15 @@
+[Unit]
+Description=Skyframe flight display
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=max
+WorkingDirectory=/home/max/skyframe
+Environment=SDL_VIDEODRIVER=kmsdrm
+ExecStart=/home/max/skyframe/.venv/bin/python main.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

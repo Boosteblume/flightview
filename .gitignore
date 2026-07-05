@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets — config.yaml contains your OpenSky client_secret
+config.yaml
+
+# Packaging leftovers
+skyframe.zip
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
